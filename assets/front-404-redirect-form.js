@@ -35,7 +35,7 @@
 
     /* Every word must appear in the URI, shortest URIs first */
     function render() {
-        var words = normalize(search.value).split(/[\s\/-]+/).filter(Boolean);
+        var words = normalize(search.value).split(/[\s/-]+/).filter(Boolean);
         list.textContent = '';
 
         if (!words.length) {

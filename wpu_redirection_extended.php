@@ -4,7 +4,7 @@ Plugin Name: WPU Redirection Extended
 Plugin URI: https://github.com/WordPressUtilities/wpu_redirection_extended
 Update URI: https://github.com/WordPressUtilities/wpu_redirection_extended
 Description: Enhance the Redirection plugin with additional features.
-Version: 0.31.0
+Version: 0.31.1
 Author: darklg
 Author URI: https://darklg.me/
 Text Domain: wpu_redirection_extended
@@ -13,6 +13,7 @@ Requires at least: 6.9
 Requires PHP: 8.0
 Requires Plugins: redirection
 Network: Optional
+Tested up to: 7.1
 License: MIT License
 License URI: https://opensource.org/licenses/MIT
 */
@@ -22,7 +23,7 @@ if (!defined('ABSPATH')) {
 }
 
 class WPURedirectionExtended {
-    private $plugin_version = '0.31.0';
+    private $plugin_version = '0.31.1';
     private $plugin_settings = array(
         'id' => 'wpu_redirection_extended',
         'name' => 'WPU Redirection Extended'
