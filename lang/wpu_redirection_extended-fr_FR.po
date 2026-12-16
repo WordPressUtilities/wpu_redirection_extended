@@ -404,6 +404,18 @@ msgstr "URL cible"
 msgid "Suggestions"
 msgstr "Suggestions"
 
+#: .././inc/tpl/front-404-redirect-form.php
+msgid "Results"
+msgstr "Résultats"
+
+#: .././inc/tpl/front-404-redirect-form.php
+msgid "No results"
+msgstr "Aucun résultat"
+
+#: .././inc/tpl/front-404-redirect-form.php
+msgid "Search a URL…"
+msgstr "Rechercher une URL…"
+
 #: .././inc/tpl/front-404-redirect-form.php:26
 msgid "Redirect"
 msgstr "Rediriger"

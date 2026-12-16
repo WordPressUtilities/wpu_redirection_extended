@@ -4,7 +4,7 @@ Plugin Name: WPU Redirection Extended
 Plugin URI: https://github.com/WordPressUtilities/wpu_redirection_extended
 Update URI: https://github.com/WordPressUtilities/wpu_redirection_extended
 Description: Enhance the Redirection plugin with additional features.
-Version: 0.30.1
+Version: 0.31.0
 Author: darklg
 Author URI: https://darklg.me/
 Text Domain: wpu_redirection_extended
@@ -22,7 +22,7 @@ if (!defined('ABSPATH')) {
 }
 
 class WPURedirectionExtended {
-    private $plugin_version = '0.30.1';
+    private $plugin_version = '0.31.0';
     private $plugin_settings = array(
         'id' => 'wpu_redirection_extended',
         'name' => 'WPU Redirection Extended'
@@ -2528,6 +2528,18 @@ class WPURedirectionExtended {
         }
 
         $suggestions = $this->suggest_redirections_for_uri($source);
+
+        /* Searchable pool for the modal autocomplete, one entry per trailing-slash variant pair */
+        $pool = array();
+        foreach ($this->get_existing_slugs() as $slug) {
+            $pool[untrailingslashit($slug)] ??= $slug;
+        }
+        $pool = array_values($pool);
+
+        wp_enqueue_style('wpu-redirection-extended-front-404', plugins_url('assets/front-404-redirect-form.css', __FILE__), array(), $this->plugin_version);
+        if (!empty($pool)) {
+            wp_enqueue_script('wpu-redirection-extended-front-404', plugins_url('assets/front-404-redirect-form.js', __FILE__), array(), $this->plugin_version, true);
+        }
 
         include __DIR__ . '/inc/tpl/front-404-redirect-form.php';
     }

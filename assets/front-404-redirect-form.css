@@ -1,0 +1,96 @@
+/* Front 404 quick-redirect modal: rules scoped by ID to win over theme styles */
+#wpu-redir-ext-404-modal {
+    z-index: 99999;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    box-sizing: border-box;
+    width: 400px;
+    max-width: calc(100vw - 40px);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .4);
+    font: 14px/1.4 sans-serif;
+    color: #fff;
+    background: #1d2327;
+}
+
+#wpu-redir-ext-404-modal .wpu-redir-ext-404__close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 0;
+    font-size: 20px;
+    line-height: 1;
+    color: #fff;
+    background: transparent;
+    cursor: pointer;
+}
+
+#wpu-redir-ext-404-modal .wpu-redir-ext-404__form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#wpu-redir-ext-404-modal .wpu-redir-ext-404__title {
+    font-size: 15px;
+}
+
+#wpu-redir-ext-404-modal .wpu-redir-ext-404__field {
+    box-sizing: border-box;
+    padding: 6px 8px;
+}
+
+#wpu-redir-ext-404-modal .wpu-redir-ext-404__panel {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px;
+    border: 1px solid #50575e;
+    border-radius: 6px;
+    background: #2c3338;
+}
+
+#wpu-redir-ext-404-modal .wpu-redir-ext-404__search {
+    box-sizing: border-box;
+    padding: 4px 8px;
+    border: 1px solid #50575e;
+    border-radius: 4px;
+    font-size: .9em;
+    color: #fff;
+    background: #1d2327;
+}
+
+#wpu-redir-ext-404-modal .wpu-redir-ext-404__label,
+#wpu-redir-ext-404-modal .wpu-redir-ext-404__empty {
+    font-size: 12px;
+    opacity: .7;
+}
+
+#wpu-redir-ext-404-modal .wpu-redir-ext-404__results {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+#wpu-redir-ext-404-modal .wpu-redir-ext-404__suggestion {
+    padding: .2em .4em;
+    border: 1px solid #50575e;
+    border-radius: 4px;
+    font-size: .9em;
+    text-align: left;
+    color: #fff;
+    background: #1d2327;
+    cursor: pointer;
+}
+
+#wpu-redir-ext-404-modal .wpu-redir-ext-404__submit {
+    padding: 6px 12px;
+    color: #000 !important;
+    background: #fff !important;
+    cursor: pointer;
+}
